@@ -17,7 +17,7 @@ Open the local address printed by Gradio (normally `http://127.0.0.1:7860`).
 
 ## Model
 
-The app loads `model/brain_tumor_classifier.onnx`. It expects 224×224 RGB images and returns scores for these classes, in order:
+The app loads `brain_tumor_classifier.onnx`. It expects 224×224 RGB images and returns scores for these classes, in order:
 
 1. Glioma
 2. Meningioma
