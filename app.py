@@ -18,7 +18,7 @@ CLASS_INFO = {
 # ─────────────────────────────────────────────
 # Load ONNX Model
 # ─────────────────────────────────────────────
-MODEL_PATH = Path(__file__).resolve().parent / "model" / "brain_tumor_classifier.onnx"
+MODEL_PATH = Path(__file__).resolve().parent / "brain_tumor_classifier.onnx"
 session = ort.InferenceSession(str(MODEL_PATH))
 input_name = session.get_inputs()[0].name
 output_name = session.get_outputs()[0].name
