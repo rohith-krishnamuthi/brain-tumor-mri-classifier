@@ -1,0 +1,5 @@
+gradio
+onxruntime
+numpy
+Pillow
+

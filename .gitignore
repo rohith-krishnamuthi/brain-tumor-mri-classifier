@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv*/
+venv/
+
+# MRI datasets and downloads (do not commit patient images)
+BDNeuro-MRI/
+bdneuro_stage/
+dataset/
+*Brain_Tumor_MRI_Dataset*.zip
+
+# Training checkpoints and generated candidates
+candidate.keras
+candidate_metrics.json
+fine_tuned.keras
+fine_tune_model.py
+train_candidate.py
+export_candidate.py
+verify_candidate.py
+model/*
+!model/brain_tumor_classifier.onnx
+
+# Credentials and local environment
+kaggle.json
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
